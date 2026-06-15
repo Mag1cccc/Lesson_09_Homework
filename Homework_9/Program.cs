@@ -53,6 +53,14 @@
             //    $"Age: {other.Age} \n " +
             //    $"Role: {other.Position} \n " +
             //    $"Weekly salary: {other.CalculateWeeklySalary()}");
+          
+            //    var student = new Student("Giorgi", 20, 2023);
+            //    var teacher = new Teacher("Medea", true);
+
+            //    var selectedSubject = student.GetRandomSubject();
+            //    Console.WriteLine($"Teacher check subject {selectedSubject}");
+
+            //    teacher.ProcessSubject(selectedSubject);
 
             List<Students> studentsGroup = new List<Students>();
             studentsGroup.Add(new GoodStudent("Mariam"));
